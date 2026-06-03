@@ -8,6 +8,54 @@ Every version is production code — not toy examples. Each one teaches a patter
 
 ---
 
+## What This Does (No Technical Knowledge Required)
+
+Imagine you need to post on LinkedIn every week about what you're learning or building. The problem most people face:
+
+- You sit down to write and go blank
+- You write something but it sounds generic, not like you
+- You repeat the same angles over and over without realising it
+- It takes 30–60 minutes per post
+
+**This agent solves all four problems.**
+
+You give it a topic — for example `"building in public"` — and it:
+
+1. **Researches** the topic and finds useful angles to write about
+2. **Checks what you've written before** so it doesn't repeat the same ideas
+3. **Writes a draft** in your voice, using your past posts as a style reference
+4. **Critiques its own draft** — finds what's weak and rewrites to fix it
+5. **Reviews the result** against quality rules before approving
+6. **Saves the approved post** so future posts can learn from it
+
+The more you use it, the better it gets — because every approved post teaches it more about your voice and what topics you've already covered.
+
+### What it produces
+
+A ready-to-post LinkedIn post (or Twitter / Instagram / Threads) that:
+- Sounds like **you wrote it**, not like generic AI marketing copy
+- Has a strong opening line that makes people stop scrolling
+- Ends with a question or call to action
+- Doesn't repeat angles from your previous posts
+- Follows platform-specific length and format rules
+
+### Who this is for
+
+| Person | How they use it |
+|---|---|
+| Developer building in public | Post weekly learning updates without the blank-page problem |
+| Founder documenting their journey | Consistent voice across posts, even on busy weeks |
+| Engineer transitioning careers | Build a visible portfolio of thinking while learning |
+| Anyone with knowledge but no time | Turn a topic into a publishable post in under a minute |
+
+### What it is NOT
+
+- It does not post automatically to your social media (that is V5, coming soon)
+- It does not make things up — if you ask it to write about your experience, it uses context you give it
+- It is not a replacement for your ideas — you still choose the topic, it handles the writing work
+
+---
+
 ## Current Architecture
 
 ```
