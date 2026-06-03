@@ -1,0 +1,31 @@
+# Environment — never commit API keys
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Generated agent output — local only
+data/
+
+# Embedding model cache — downloads automatically on first run (~90MB)
+fastembed_cache/
+.fastembed_cache/
+
+# Local Claude Code config — contains absolute paths
+.claude/settings.local.json
+.mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
